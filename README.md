@@ -75,3 +75,5 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=gitlab" height="40" alt="gitlab logo"  />
 </div>
+
+[![@tamamfb's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=tamamfb&theme=0)](https://git-wrapped.com/2026/tamamfb)
